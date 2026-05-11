@@ -1,0 +1,3 @@
+ticker,position_type,quantity,strike,expiry,option_type,underlying
+AAPL,stock,24679,,,,
+CAT,stock,171,,,,
